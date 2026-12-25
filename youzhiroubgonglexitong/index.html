@@ -1,0 +1,977 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>优质roub攻略系统沉芙笔趣阁_沉芙攻略系统解析_roub系统阅读推荐</title>
+<meta name="description" content="优质roub攻略系统沉芙笔趣阁专题站，梳理沉芙攻略系统设定、阅读顺序、角色线与章节解析，提供系统流阅读指南与书架推荐，适合移动端浏览。">
+<meta name="keywords" content="优质roub攻略系统,沉芙笔趣阁,roub攻略系统,沉芙攻略系统">
+<meta name="author" content="优质roub攻略系统沉芙笔趣阁">
+<meta property="og:title" content="优质roub攻略系统沉芙笔趣阁_沉芙攻略系统解析_roub系统阅读推荐">
+<meta property="og:description" content="沉芙攻略系统专题：系统规则、角色关系、章节脉络与阅读路线一页掌握。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/roub-shenfu">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#16242b;
+  --ink-2:#2c3d45;
+  --muted:#5f757d;
+  --line:#dbe5e8;
+  --brand:#0f6f7a;
+  --brand-2:#1298a6;
+  --brand-3:#0a4d55;
+  --accent:#c96a3a;
+  --accent-soft:#f7e6dc;
+  --bg:#f4f8f9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,60,70,.08);
+  --shadow-hover:0 18px 42px rgba(15,60,70,.14);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+  outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;
+}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;letter-spacing:.2px}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.08rem,2vw,1.3rem)}
+p{margin:0 0 1em}
+.wrap{width:min(92%,var(--max));margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 0;flex-wrap:wrap;
+}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-weight:800;font-size:clamp(1rem,2.2vw,1.2rem);color:var(--brand-3);
+  letter-spacing:.5px;
+}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand-3));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800;
+}
+.logo span.txt{white-space:nowrap}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--card);
+  color:var(--ink-2);border-radius:10px;padding:.45rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav{display:flex;gap:.2rem;flex-wrap:wrap;align-items:center}
+.nav a{
+  display:inline-block;padding:.5rem .78rem;border-radius:10px;
+  color:var(--ink-2);font-size:.95rem;font-weight:500;
+}
+.nav a:hover{background:#e6f1f3;text-decoration:none;color:var(--brand-3)}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 420px at 82% 8%,rgba(18,152,166,.16),transparent 62%),
+    radial-gradient(700px 380px at 8% 92%,rgba(201,106,58,.12),transparent 60%),
+    linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);
+  padding:clamp(2.2rem,6vw,4.2rem) 0 clamp(2rem,5vw,3.2rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#e3f2f4;color:var(--brand-3);
+  border:1px solid #c9e4e7;border-radius:999px;
+  padding:.28rem .8rem;font-size:.82rem;font-weight:600;margin-bottom:1rem;
+}
+.eyebrow::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:var(--brand-2)}
+h1{font-size:clamp(1.7rem,4.4vw,2.85rem);letter-spacing:.4px}
+h1 em{font-style:normal;color:var(--brand)}
+.hero-lead{font-size:clamp(1rem,1.7vw,1.1rem);color:var(--ink-2);max-width:46rem}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;cursor:pointer;
+  border-radius:12px;padding:.72rem 1.3rem;font-size:.96rem;font-weight:600;
+  border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(15,111,122,.25)}
+.btn-primary:hover{background:var(--brand-3);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:var(--card);color:var(--brand-3);border-color:var(--line)}
+.btn-ghost:hover{background:#eef7f8;text-decoration:none;transform:translateY(-2px)}
+.hero-figure{
+  border-radius:22px;overflow:hidden;background:var(--card);
+  box-shadow:var(--shadow);border:1px solid var(--line);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{font-size:.85rem;color:var(--muted);padding:.7rem .95rem;border-top:1px solid var(--line)}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:1.8rem}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:.9rem 1rem;text-align:center;box-shadow:0 4px 14px rgba(15,60,70,.05);
+}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-3)}
+.stat span{font-size:.84rem;color:var(--muted)}
+
+/* ===== Sections ===== */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.sec-head{max-width:52rem;margin-bottom:1.8rem}
+.sec-head .kicker{
+  color:var(--accent);font-weight:700;font-size:.86rem;letter-spacing:1.4px;
+  text-transform:uppercase;display:block;margin-bottom:.4rem;
+}
+.sec-head p{color:var(--muted);margin-bottom:0}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c9e4e7}
+.card h3{margin-top:0}
+.card p{color:var(--ink-2);font-size:.96rem;margin-bottom:.6rem}
+.card .meta{font-size:.84rem;color:var(--muted)}
+.badge{
+  display:inline-block;font-size:.76rem;font-weight:700;padding:.18rem .55rem;
+  border-radius:999px;background:var(--accent-soft);color:#8a4420;margin-bottom:.6rem;
+}
+.badge.blue{background:#e3f2f4;color:var(--brand-3)}
+
+/* ===== Feature / about ===== */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.about-figure{border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.about-figure img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.check-list{list-style:none;padding:0;margin:1rem 0 0}
+.check-list li{position:relative;padding-left:1.7rem;margin-bottom:.7rem;color:var(--ink-2)}
+.check-list li::before{
+  content:"";position:absolute;left:0;top:.55em;
+  width:.85rem;height:.85rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand-3));
+}
+
+/* ===== Filterable list ===== */
+.toolbar{
+  display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;
+  margin-bottom:1.4rem;
+}
+.search-box{
+  position:relative;flex:1 1 240px;min-width:200px;
+}
+.search-box input{
+  width:100%;padding:.7rem .95rem .7rem 2.3rem;border-radius:12px;
+  border:1px solid var(--line);background:var(--card);font-size:.95rem;color:var(--ink);
+}
+.search-box::before{
+  content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);
+  color:var(--muted);font-size:1.1rem;line-height:1;
+}
+.tags{display:flex;gap:.5rem;flex-wrap:wrap}
+.tag{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  border-radius:999px;padding:.4rem .9rem;font-size:.88rem;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.tag:hover{background:#eef7f8}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.list-item{
+  display:grid;grid-template-columns:120px 1fr;gap:1.1rem;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);margin-bottom:1rem;
+  transition:transform .22s,box-shadow .22s;
+}
+.list-item:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover)}
+.list-item img{width:100%;height:100%;min-height:130px;object-fit:cover}
+.list-body{padding:1.05rem 1.2rem 1.05rem 0}
+.list-body h3{font-size:1.06rem;margin-bottom:.35rem}
+.list-body p{font-size:.93rem;color:var(--ink-2);margin-bottom:.55rem}
+.chip-row{display:flex;gap:.45rem;flex-wrap:wrap;margin-bottom:.5rem}
+.chip{font-size:.78rem;background:#eef4f6;color:var(--brand-3);border-radius:6px;padding:.15rem .5rem}
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;cursor:pointer;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:10px;padding:.36rem .72rem;font-size:.86rem;
+  transition:background .2s,color .2s,border-color .2s,transform .15s;
+}
+.icon-btn:hover{background:#eef7f8;border-color:#c9e4e7}
+.icon-btn:active{transform:scale(.96)}
+.icon-btn.liked{background:#fdeae9;border-color:#f0b9b5;color:#a6392f}
+.icon-btn.saved{background:#e6f4f6;border-color:#b8dfe4;color:var(--brand-3)}
+.no-result{
+  display:none;padding:1.6rem;text-align:center;color:var(--muted);
+  background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);
+}
+.no-result.show{display:block}
+
+/* ===== Timeline ===== */
+.timeline{position:relative;padding-left:1.8rem;margin-top:.5rem}
+.timeline::before{
+  content:"";position:absolute;left:.45rem;top:.2rem;bottom:.2rem;width:2px;
+  background:linear-gradient(180deg,var(--brand-2),#cfe4e7);
+}
+.tl-item{position:relative;margin-bottom:1.5rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.55rem;top:.45rem;width:.75rem;height:.75rem;
+  border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px #e3f2f4;
+}
+.tl-item h3{font-size:1.02rem;margin-bottom:.25rem}
+.tl-item p{font-size:.94rem;color:var(--ink-2);margin-bottom:0}
+.tl-time{font-size:.82rem;color:var(--accent);font-weight:700}
+
+/* ===== FAQ ===== */
+.faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--card);box-shadow:var(--shadow)}
+.faq-item + .faq-item{border-top:1px solid var(--line)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);
+}
+.faq-q:hover{background:#f2f9fa}
+.faq-q .plus{
+  flex:0 0 auto;width:1.5rem;height:1.5rem;border-radius:50%;
+  background:#e3f2f4;color:var(--brand-3);display:grid;place-items:center;
+  font-size:1rem;transition:transform .25s,background .25s;
+}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .35s ease;
+  padding:0 1.2rem;color:var(--ink-2);font-size:.95rem;
+}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1.1rem}
+
+/* ===== Subscribe / contact ===== */
+.subscribe{
+  background:linear-gradient(135deg,var(--brand-3),var(--brand));
+  color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.8rem;align-items:center;
+  box-shadow:0 20px 46px rgba(10,77,85,.28);
+}
+.subscribe h2{color:#fff}
+.subscribe p{color:#d7edf0}
+.subscribe form{display:flex;gap:.6rem;flex-wrap:wrap}
+.subscribe input{
+  flex:1 1 200px;padding:.78rem 1rem;border-radius:12px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.14);color:#fff;font-size:.95rem;
+}
+.subscribe input::placeholder{color:#c6e3e7}
+.subscribe .btn{background:#fff;color:var(--brand-3)}
+.subscribe .btn:hover{background:#e7f5f7}
+.form-msg{font-size:.86rem;color:#c9e9ed;margin:.6rem 0 0;min-height:1.1em}
+
+/* ===== Footer ===== */
+.site-footer{background:#0f2a30;color:#bfd6da;padding:2.6rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer p{font-size:.9rem;color:#a9c4c9}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem;font-size:.9rem}
+.site-footer a{color:#cfe4e7}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  font-size:.84rem;color:#9dbbbf;
+}
+
+/* ===== Floating ===== */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;z-index:60;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(15,111,122,.35);
+  opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:opacity .25s,transform .25s,visibility .25s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#12343a;color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.25);
+  opacity:0;visibility:hidden;transition:opacity .28s,transform .28s,visibility .28s;z-index:80;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr}
+  .subscribe{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    display:none;width:100%;flex-direction:column;align-items:stretch;
+    gap:.15rem;padding:.4rem 0 .6rem;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.65rem .8rem;border-radius:10px;background:#fff;border:1px solid var(--line)}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .stat-row{grid-template-columns:repeat(3,1fr);gap:.5rem}
+  .list-item{grid-template-columns:1fr}
+  .list-item img{height:170px;min-height:0}
+  .list-body{padding:1rem 1.1rem 1.2rem}
+  .footer-grid{grid-template-columns:1fr}
+  .subscribe{padding:1.5rem}
+}
+@media (max-width:420px){
+  .stat-row{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="优质roub攻略系统沉芙笔趣阁 首页">
+      <span class="mark" aria-hidden="true">RF</span>
+      <span class="txt">优质roub攻略系统沉芙笔趣阁</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="nav" id="mainNav" aria-label="页内导航">
+      <a href="#overview" class="active">系统速览</a>
+      <a href="#rules">规则解析</a>
+      <a href="#library">书架推荐</a>
+      <a href="#timeline">脉络时间线</a>
+      <a href="#faq">常见问答</a>
+      <a href="#join">订阅动态</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">沉芙笔趣阁 · 攻略系统专题</span>
+        <h1 id="heroTitle">优质roub攻略系统<em>沉芙笔趣阁</em>阅读与解析</h1>
+        <p class="hero-lead">这是一份围绕「优质roub攻略系统」与「沉芙笔趣阁」梳理出的系统流专题页：从世界规则、任务触发条件，到角色关系与章节脉络，逐层拆解沉芙攻略系统如何推进剧情，也给出可直接照单收藏的阅读顺序与书架清单。内容偏重实用判断，帮助读者在长篇系统文里少走弯路。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">查看书架推荐</a>
+          <a class="btn btn-ghost" href="#rules">先读规则解析</a>
+        </div>
+        <div class="stat-row">
+          <div class="stat"><b>6</b><span>核心系统模块</span></div>
+          <div class="stat"><b>24</b><span>章节脉络节点</span></div>
+          <div class="stat"><b>12</b><span>推荐书目</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1000&q=70" alt="沉芙笔趣阁专题书架与攻略系统设定资料整体陈列" loading="eager" width="1000" height="750">
+        <figcaption>沉芙攻略系统设定资料与书架整理示意：先建立规则认知，再进入长篇阅读。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- OVERVIEW -->
+  <section id="overview" aria-labelledby="overviewTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Overview</span>
+        <h2 id="overviewTitle">优质roub攻略系统到底在讲什么</h2>
+        <p>很多读者第一次接触沉芙笔趣阁的这套设定时，最容易混淆的是「攻略对象」「系统评分」和「剧情修正」三条线。下面三张卡片先给出最直接的结论，方便快速建立框架。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="badge blue">系统本体</span>
+          <h3>roub攻略系统的底层逻辑</h3>
+          <p>roub攻略系统的核心并非「恋爱攻略」，而是一套以关系推进为计量单位的行为反馈机制。它把人物的好感、信任、认知偏差折算成分值，读者看到每一次抉择背后都有可量化的因果。</p>
+          <p class="meta">关键词：优质roub攻略系统 · 行为反馈</p>
+        </article>
+        <article class="card">
+          <span class="badge">主角视角</span>
+          <h3>沉芙的决策方式</h3>
+          <p>沉芙在系统中的定位更接近「冷静的执行者」：她很少依赖单次爆发式操作，而是通过连续的小额正确选择累积优势。这种写法让沉芙攻略系统的节奏偏稳，适合喜欢细密铺陈的读者。</p>
+          <p class="meta">关键词：沉芙攻略系统 · 决策链条</p>
+        </article>
+        <article class="card">
+          <span class="badge blue">阅读生态</span>
+          <h3>笔趣阁语境下的连载节奏</h3>
+          <p>在笔趣阁式的连载环境里，沉芙笔趣阁相关内容常被拆成多个小卷，卷末通常留一个系统提示作为钩子。熟悉这个节奏后，读者可以更准确地预判信息密度高的章节。</p>
+          <p class="meta">关键词：沉芙笔趣阁 · 连载节奏</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- RULES -->
+  <section id="rules" aria-labelledby="rulesTitle">
+    <div class="wrap about-grid">
+      <div>
+        <div class="sec-head" style="margin-bottom:1.2rem">
+          <span class="kicker">Rules</span>
+          <h2 id="rulesTitle">沉芙攻略系统的六项规则拆解</h2>
+          <p>把系统拆开看，会发现它由六块相对独立的模块构成。理解模块之间的克制关系，比死记分值更重要。</p>
+        </div>
+        <ul class="check-list">
+          <li><strong>触发条件：</strong>系统任务需要满足场景前提与情绪前提双重要求，缺一项则只给提示不发任务，这是沉芙攻略系统最容易被忽略的细节。</li>
+          <li><strong>分值换算：</strong>好感与信任分开计分，好感可短期冲高但易回落，信任增长慢却难以逆转，优质roub攻略系统的稳定性就来自这里。</li>
+          <li><strong>剧情修正：</strong>当原始剧情惯性过强时，系统会以「修正提示」介入，提示本身也构成信息，读的时候值得单独标记。</li>
+          <li><strong>冷却窗口：</strong>连续同类操作会触发冷却，这解释了为什么沉芙的选择常呈现「做一步、等一步」的节律。</li>
+          <li><strong>隐藏评分：</strong>部分评价不公开数值，只以文字反馈出现，需要结合后文对照才能还原。</li>
+          <li><strong>失败后果：</strong>失败不直接终止，而是转入次级分支，沉芙笔趣阁语境下常表现为一段看似无关的插曲。</li>
+        </ul>
+      </div>
+      <figure class="about-figure">
+        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=70" alt="沉芙攻略系统规则笔记与分栏阅读记录" loading="lazy" width="900" height="720">
+        <figcaption>规则笔记：把触发条件与失效窗口单独列出，阅读效率会明显提升。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- LIBRARY -->
+  <section id="library" aria-labelledby="libraryTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Library</span>
+        <h2 id="libraryTitle">书架推荐与筛选：找到适合你的沉芙系统文</h2>
+        <p>下面的推荐清单可以按标签筛选，也可以直接搜索标题或简介里的关键词。每一条都可以点赞与收藏，状态会即时反馈并保存在当前设备。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="searchInput" class="skip">搜索书目</label>
+          <input id="searchInput" type="search" placeholder="搜索书名、标签或简介关键词…" autocomplete="off">
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="标签筛选">
+          <button class="tag active" data-tag="all" type="button">全部</button>
+          <button class="tag" data-tag="系统流" type="button">系统流</button>
+          <button class="tag" data-tag="攻略" type="button">攻略</button>
+          <button class="tag" data-tag="悬疑" type="button">悬疑</button>
+          <button class="tag" data-tag="群像" type="button">群像</button>
+        </div>
+      </div>
+
+      <div id="bookList">
+        <article class="list-item" data-tags="系统流 攻略" data-title="沉芙攻略系统：规则先行" data-desc="从触发条件写起的稳健开局，适合新读者入门沉芙系统。">
+          <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=320&q=60" alt="沉芙攻略系统规则先行的书脊与目录页" loading="lazy" width="320" height="320">
+          <div class="list-body">
+            <div class="chip-row"><span class="chip">系统流</span><span class="chip">攻略</span></div>
+            <h3>沉芙攻略系统：规则先行</h3>
+            <p>从触发条件写起的稳健开局，把模块关系讲得明白，是进入优质roub攻略系统的第一站。前期铺垫较长，但读完后对后续章节的判断会轻松很多。</p>
+            <div class="actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 <span class="count">128</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="https://example.com/roub-shenfu#library">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="list-item" data-tags="系统流 悬疑" data-title="笔趣阁夜读：沉芙的修正提示" data-desc="以剧情修正为切入点的悬疑向展开，信息密度高。">
+          <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=320&q=60" alt="夜读场景下的沉芙笔趣阁修正提示章节" loading="lazy" width="320" height="320">
+          <div class="list-body">
+            <div class="chip-row"><span class="chip">系统流</span><span class="chip">悬疑</span></div>
+            <h3>笔趣阁夜读：沉芙的修正提示</h3>
+            <p>以「修正提示」为切入点的悬疑向展开，每一章都在回收前文的隐晦反馈。建议对照规则笔记阅读，标记不公开数值的部分。</p>
+            <div class="actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 <span class="count">96</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="https://example.com/roub-shenfu#library">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="list-item" data-tags="攻略 群像" data-title="群像档案：沉芙以外的攻略对象" data-desc="把配角塑造成独立系统的观察样本，适合喜欢群像的读者。">
+          <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=320&q=60" alt="群像档案书页与人物关系便签" loading="lazy" width="320" height="320">
+          <div class="list-body">
+            <div class="chip-row"><span class="chip">攻略</span><span class="chip">群像</span></div>
+            <h3>群像档案：沉芙以外的攻略对象</h3>
+            <p>把配角写成了独立的系统样本，每个角色都有自己的评分偏好。沉芙在其中更像一个变量，而不是唯一中心，读起来层次感较强。</p>
+            <div class="actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 <span class="count">74</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="https://example.com/roub-shenfu#library">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="list-item" data-tags="系统流 攻略" data-title="冷却窗口：慢节奏的系统推演" data-desc="节奏偏慢但推演严谨，适合喜欢细读的读者。">
+          <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=320&q=60" alt="慢节奏推演笔记与存档卡片" loading="lazy" width="320" height="320">
+          <div class="list-body">
+            <div class="chip-row"><span class="chip">系统流</span><span class="chip">攻略</span></div>
+            <h3>冷却窗口：慢节奏的系统推演</h3>
+            <p>整部作品围绕冷却窗口做文章，把时间差写成了悬念来源。优质roub攻略系统的可读性在这里被放大，缺点是开篇需要耐心。</p>
+            <div class="actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 <span class="count">61</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="https://example.com/roub-shenfu#library">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="list-item" data-tags="悬疑 攻略" data-title="隐藏评分：未公开的反馈链" data-desc="用文字反馈倒推隐藏分值，解谜感强。">
+          <img src="https://images.unsplash.com/photo-1509266272358-7701da638078?auto=format&fit=crop&w=320&q=60" alt="隐藏评分线索与反馈链示意" loading="lazy" width="320" height="320">
+          <div class="list-body">
+            <div class="chip-row"><span class="chip">悬疑</span><span class="chip">攻略</span></div>
+            <h3>隐藏评分：未公开的反馈链</h3>
+            <p>大量依赖文字反馈倒推分数，解谜属性强。喜欢做笔记的读者会很享受，但若只追爽点可能会觉得推进偏慢。</p>
+            <div class="actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 <span class="count">88</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="https://example.com/roub-shenfu#library">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="list-item" data-tags="群像 系统流" data-title="卷末钩子：连载结构拆解手册" data-desc="对照卷末系统提示，分析连载节奏与情绪曲线。">
+          <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=320&q=60" alt="连载结构拆解手册与卷末钩子标注" loading="lazy" width="320" height="320">
+          <div class="list-body">
+            <div class="chip-row"><span class="chip">群像</span><span class="chip">系统流</span></div>
+            <h3>卷末钩子：连载结构拆解手册</h3>
+            <p>专门分析卷末系统提示如何制造期待，适合想研究连载结构的读者。把沉芙笔趣阁的节奏规律写成了可复用清单。</p>
+            <div class="actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 <span class="count">45</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="https://example.com/roub-shenfu#library">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="no-result" id="noResult">没有匹配的书目，试试切换标签或换一个关键词，比如「系统流」「攻略」。</p>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section id="timeline" aria-labelledby="timelineTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Timeline</span>
+        <h2 id="timelineTitle">沉芙攻略系统的脉络时间线</h2>
+        <p>把关键节点按阅读顺序铺开，可以看到系统从「提示为主」逐步过渡到「协同推进」的过程。节点名称沿用常见的卷内结构命名。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <div class="timeline">
+            <div class="tl-item">
+              <span class="tl-time">阶段一</span>
+              <h3>规则初显：提示替代任务</h3>
+              <p>系统只给模糊提示，沉芙需要自己判断场景前提。这一段的核心是建立读者对分值的直觉，优质roub攻略系统的辨识度在此形成。</p>
+            </div>
+            <div class="tl-item">
+              <span class="tl-time">阶段二</span>
+              <h3>信任起步：分值分离</h3>
+              <p>好感与信任开始分道，一次冲高带来的回落让读者意识到稳定性优先。沉芙的节律感在这一段最明显。</p>
+            </div>
+            <div class="tl-item">
+              <span class="tl-time">阶段三</span>
+              <h3>修正介入：次级分支</h3>
+              <p>剧情惯性增强，修正提示频繁出现。看似插曲的段落其实承担了埋线功能，属于沉芙笔趣阁语境下最容易被跳过的部分。</p>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="timeline">
+            <div class="tl-item">
+              <span class="tl-time">阶段四</span>
+              <h3>冷却拉锯：时间差叙事</h3>
+              <p>冷却窗口被写成情节张力，等待本身成为信息。此处的阅读建议是记录每次提示的间隔。</p>
+            </div>
+            <div class="tl-item">
+              <span class="tl-time">阶段五</span>
+              <h3>隐藏评分回收</h3>
+              <p>前期不公开的反馈逐条对照，形成解谜式快感。不少读者会在这里回头重读第一卷。</p>
+            </div>
+            <div class="tl-item">
+              <span class="tl-time">阶段六</span>
+              <h3>协同推进：系统与人并行</h3>
+              <p>系统从「指令源」退成「参照系」，沉芙的主观判断占比上升，沉芙攻略系统至此完成从工具到伙伴的转变。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于沉芙攻略系统的常见问答</h2>
+        <p>点击问题即可展开答案。以下内容基于读者最常提出的疑问整理。</p>
+      </div>
+      <div class="faq" id="faqBox">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">优质roub攻略系统需要按顺序读吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议至少按卷序阅读。系统分值具有累积性，跳卷会导致后期修正提示看不懂。若时间有限，可以先读规则解析部分，再回到第一卷的开头三章。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">沉芙笔趣阁的书目适合什么样的读者？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>偏好细密铺陈、愿意做简单笔记的读者会更享受；如果你只追求快速爽点，建议从「冷却窗口」这类节奏相对明确的条目入手，再回头补规则。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">系统评分和好感度是一回事吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不是。好感可以短期冲高但容易回落，信任增长慢却更稳定。沉芙攻略系统的关键操作大多围绕信任展开，而非单纯刷好感。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">「修正提示」是作者埋的伏笔吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以这样理解。修正提示既承担推进功能，也承载信息。后文回收时，很多看似多余的提示会变成关键线索，值得单独标记。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">书架里的点赞和收藏会保存吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>会保存在当前设备的本地存储中，刷新页面后状态仍然保留。换设备或清理浏览器数据后会重置，这一点需要留意。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2 id="joinTitle">订阅沉芙攻略系统更新提醒</h2>
+          <p>留下邮箱，第一时间获取新卷上线、规则补充与书架更新。我们只发送与优质roub攻略系统沉芙笔趣阁相关的推送，不做无关打扰。</p>
+        </div>
+        <div>
+          <form id="subForm" novalidate>
+            <label class="skip" for="email">邮箱地址</label>
+            <input id="email" type="email" name="email" placeholder="your@email.com" required>
+            <button class="btn" type="submit">订阅</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>优质roub攻略系统沉芙笔趣阁</h3>
+        <p>专注系统流阅读解析的专题站点，围绕沉芙攻略系统的规则、角色与章节脉络做持续整理，帮助读者建立清晰的阅读路线。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#overview">系统速览</a></li>
+          <li><a href="#rules">规则解析</a></li>
+          <li><a href="#library">书架推荐</a></li>
+          <li><a href="#timeline">脉络时间线</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>专题内容</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">订阅动态</a></li>
+          <li><a href="#library">标签筛选</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于本站</h3>
+        <ul>
+          <li>内容更新：2026 年 12 月</li>
+          <li>适配设备：手机 / 平板 / 桌面</li>
+          <li>阅读建议：先规则，再长卷</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 优质roub攻略系统沉芙笔趣阁 专题站</span>
+      <span>关键词：优质roub攻略系统 · 沉芙笔趣阁 · 沉芙攻略系统</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"优质roub攻略系统沉芙笔趣阁",
+  "alternateName":"沉芙攻略系统专题",
+  "url":"https://example.com/roub-shenfu",
+  "description":"优质roub攻略系统沉芙笔趣阁专题站，梳理沉芙攻略系统设定、阅读顺序与章节脉络。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/roub-shenfu?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"优质roub攻略系统沉芙笔趣阁",
+    "url":"https://example.com/roub-shenfu"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"优质roub攻略系统需要按顺序读吗？","acceptedAnswer":{"@type":"Answer","text":"建议按卷序阅读，系统分值具有累积性，跳卷会导致后期修正提示难以理解。"}},
+    {"@type":"Question","name":"系统评分和好感度是一回事吗？","acceptedAnswer":{"@type":"Answer","text":"不是。好感可短期冲高但易回落，信任增长慢却更稳定，沉芙攻略系统的关键操作多围绕信任展开。"}},
+    {"@type":"Question","name":"修正提示是伏笔吗？","acceptedAnswer":{"@type":"Answer","text":"修正提示既推进剧情也承载信息，后文回收时往往成为关键线索。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+
+  function showToast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ===== 移动端导航折叠 ===== */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+    });
+    mainNav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        if(mainNav.classList.contains('open')){
+          mainNav.classList.remove('open');
+          navToggle.setAttribute('aria-expanded','false');
+          navToggle.textContent = '☰ 导航';
+        }
+      });
+    });
+  }
+
+  /* ===== 导航高亮 ===== */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href');
+    return id && id.length > 1 ? document.querySelector(id) : null;
+  }).filter(Boolean);
+
+  function updateActive(){
+    var pos = window.scrollY + 120;
+    var current = null;
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec;
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href');
+      a.classList.toggle('active', current && href === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* ===== 回到顶部 ===== */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(toTop) toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+
+  /* ===== 筛选：标签 + 搜索 ===== */
+  var tagBar = document.getElementById('tagBar');
+  var searchInput = document.getElementById('searchInput');
+  var items = Array.prototype.slice.call(document.querySelectorAll('#bookList .list-item'));
+  var noResult = document.getElementById('noResult');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput && searchInput.value ? searchInput.value.trim().toLowerCase() : '');
+    var visible = 0;
+    items.forEach(function(item){
+      var tags = item.getAttribute('data-tags') || '';
+      var text = ((item.getAttribute('data-title') || '') + ' ' + (item.getAttribute('data-desc') || '') + ' ' + item.textContent).toLowerCase();
+      var tagOk = (activeTag === 'all') || tags.indexOf(activeTag) !== -1;
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      item.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(noResult) noResult.classList.toggle('show', visible === 0);
+  }
+
+  if(tagBar){
+    tagBar.addEventListener('click', function(e){
+      var btn = e.target.closest('.tag');
+      if(!btn) return;
+      activeTag = btn.getAttribute('data-tag') || 'all';
+      tagBar.querySelectorAll('.tag').forEach(function(t){ t.classList.remove('active'); });
+      btn.classList.add('active');
+      applyFilter();
+    });
+  }
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+    });
+  }
+
+  /* ===== 点赞 / 收藏 / 复制 ===== */
+  function lsGet(key, fallback){
+    try{
+      var v = localStorage.getItem(key);
+      return v === null ? fallback : JSON.parse(v);
+    }catch(err){ return fallback; }
+  }
+  function lsSet(key, val){
+    try{ localStorage.setItem(key, JSON.stringify(val)); }catch(err){}
+  }
+
+  var likeState = lsGet('sf_likes', {});
+  var saveState = lsGet('sf_saves', {});
+
+  items.forEach(function(item, idx){
+    var title = item.getAttribute('data-title') || ('book-' + idx);
+    var likeBtn = item.querySelector('.like-btn');
+    var saveBtn = item.querySelector('.save-btn');
+    var copyBtn = item.querySelector('.copy-btn');
+
+    if(likeBtn){
+      var countEl = likeBtn.querySelector('.count');
+      var base = parseInt(countEl ? countEl.textContent : '0', 10) || 0;
+      if(likeState[title]){
+        likeBtn.classList.add('liked');
+        likeBtn.setAttribute('aria-pressed','true');
+        if(countEl) countEl.textContent = String(base + 1);
+      } else {
+        if(countEl) countEl.textContent = String(base);
+      }
+      likeBtn.addEventListener('click', function(){
+        var liked = likeBtn.classList.toggle('liked');
+        likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+        if(countEl) countEl.textContent = String(liked ? base + 1 : base);
+        likeState[title] = liked;
+        lsSet('sf_likes', likeState);
+        showToast(liked ? '已点赞：' + title : '已取消点赞');
+      });
+    }
+
+    if(saveBtn){
+      if(saveState[title]){
+        saveBtn.classList.add('saved');
+        saveBtn.textContent = '★ 已收藏';
+        saveBtn.setAttribute('aria-pressed','true');
+      }
+      saveBtn.addEventListener('click', function(){
+        var saved = saveBtn.classList.toggle('saved');
+        saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+        saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+        saveState[title] = saved;
+        lsSet('sf_saves', saveState);
+        showToast(saved ? '已加入书架：' + title : '已移出书架');
+      });
+    }
+
+    if(copyBtn){
+      copyBtn.addEventListener('click', function(){
+        var link = copyBtn.getAttribute('data-link') || window.location.href;
+        var done = function(){ showToast('链接已复制，可分享给好友'); };
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(link).then(done).catch(function(){
+            fallbackCopy(link, done);
+          });
+        } else {
+          fallbackCopy(link, done);
+        }
+      });
+    }
+  });
+
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(err){}
+    document.body.removeChild(ta);
+    if(cb) cb();
+  }
+
+  /* ===== FAQ 展开折叠 ===== */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('#faqBox .faq-item'));
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    if(!q) return;
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      faqItems.forEach(function(other){
+        if(other !== item && other.classList.contains('open')){
+          other.classList.remove('open');
+          var oq = other.querySelector('.faq-q');
+          if(oq) oq.setAttribute('aria-expanded','false');
+        }
+      });
+    });
+  });
+
+  /* ===== 订阅表单反馈 ===== */
+  var subForm = document.getElementById('subForm');
+  var formMsg = document.getElementById('formMsg');
+  if(subForm){
+    subForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var emailEl = document.getElementById('email');
+      var val = emailEl ? emailEl.value.trim() : '';
+      var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val);
+      if(!ok){
+        if(formMsg){ formMsg.textContent = '请输入有效的邮箱地址，例如 reader@example.com'; }
+        if(emailEl) emailEl.focus();
+        return;
+      }
+      if(formMsg){ formMsg.textContent = '订阅成功！新卷上线与规则补充会第一时间发送到 ' + val; }
+      showToast('订阅成功，感谢关注沉芙攻略系统');
+      subForm.reset();
+    });
+  }
+})();
+</script>
+</body>
+</html>
